@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 15:15:20 +0000
+Date: Mon, 14 Dec 2026 15:19:28 +0000
 Description: Vallum post-quantum VPN — signed APT repository
 Label: Vallum
 Origin: Vallum
 Suite: stable
 MD5Sum:
- b621fc28999d20cd36b876e94c5ea974              199 Release
+ e1eb1d0f93c17f97109c664b1b7a28eb              199 Release
  f2ff9b83e7718c914511ab8126f5f7ed             1083 main/binary-amd64/Packages
- 7ea2030a1d19711527298b50148a3c52              655 main/binary-amd64/Packages.gz
+ c344b0fd8603fb9260778c263261edb9              655 main/binary-amd64/Packages.gz
 SHA1:
- c0d549f1e0107feb57ad23e758d2f04032cc07d1              199 Release
+ 41007552712d304ea664215facb11ab631df4a15              199 Release
  457c69aadf84af8f600901531af0010d6b4ce266             1083 main/binary-amd64/Packages
- 5f5c5f182c8fe9d4af7e52ffb7675a393e82cd96              655 main/binary-amd64/Packages.gz
+ 6973158a9598245d843d0f2fe50f01ab42d3e2f1              655 main/binary-amd64/Packages.gz
 SHA256:
- 7208fd7278076c357a6a4782555a8ba6481a786001db23eabbb1b268bbfbe3c6              199 Release
+ 0b43add80cc161eb88ebdfb719355b3a6d08b5081e1b28345167697eb86a6ba3              199 Release
  6b8168ee846a7944ef6bf27751dbaabddc4ae6c2461169c6452dd0a11d761627             1083 main/binary-amd64/Packages
- 4475c53a50b416c99290eeb0ea5cc59f45f619882b44503c457caeb4e40a4e99              655 main/binary-amd64/Packages.gz
+ 1fedfee7d9950591c4c1b64f51034500d4cfcd87214e0063aa0cd305c6bd8dff              655 main/binary-amd64/Packages.gz
 SHA512:
- 02e2b6db39782d243f3843f24e8eba09328be5f9d374ab1ae28a432cf9c70e42843f5e9f34a288449653cd501269ef919bb7d19d308dcdb79689e3bace3101f8              199 Release
+ d52c72cdac42e89dcf366959c8082451274a90442dbe4ab8a20213339074c6106c8602dccdf3567830c0042662505c97167dd8657eb333571b6c1704633be680              199 Release
  c96d1ae6be2436803261f823867748b86dec351109d9b50bd239ea1033558f17e843ca8a141a78d60c0765cbe555834d08701cd728fcd400c4422c98330e462b             1083 main/binary-amd64/Packages
- 4f4ff6aba5915ac2072e79d6a840d9808c1c75f9a9025ce0f52c85b07d713811a04056f13640587b285e0103892b1129f4b721941da6dca8548031a6fa6b7f18              655 main/binary-amd64/Packages.gz
+ 92cc586a25d396b38b449de841c2fa333e4d43db24f8c494cc72c680ba5a0483b83faa9b9e31ec14ee35c967a55307f56ac9791445c74322595290bc03e46d02              655 main/binary-amd64/Packages.gz
