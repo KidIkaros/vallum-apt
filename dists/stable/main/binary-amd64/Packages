@@ -1,0 +1,33 @@
+Package: vallum
+Version: 1.16.0-1
+Architecture: amd64
+Maintainer: Vallum contributors
+Installed-Size: 16493
+Depends: libc6 (>= 2.39)
+Filename: pool/main/vallum_1.16.0-1_amd64.deb
+Size: 4436316
+MD5sum: bf4f82421cc0c55543f4bcd8b30acf18
+SHA1: 19c3d4706f1998477ac23dffb503f309f45efced
+SHA256: 0989114e86d2defe772a0d66fcef973fec0c728439a2e34b131aad3bb3ac63e0
+Section: net
+Priority: optional
+Homepage: https://github.com/KidIkaros/vallum
+Description: Vallum's daemon: TOML configuration, key management, a TUN interface, and the
+ UDP transport loop.
+ Hybrid post-quantum layer-3 tunnel.
+
+Package: vallum-desktop
+Version: 1.16.0
+Architecture: amd64
+Maintainer: Ikaros Digital, Atomguard, Vallum contributors
+Installed-Size: 10307
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/vallum-desktop_1.16.0_amd64.deb
+Size: 4032214
+MD5sum: 7bd7649529baa094b2d9d7a3be880391
+SHA1: e5039859d2c08f7cb2147e73be63e8e1bcb9031f
+SHA256: 79aa39bc92a36eee10cfe854892b488e0486065d2b7cb2e5f0481b155f1846a5
+Priority: optional
+Description: Operations cockpit for the Vallum post-quantum VPN
+ (none)
+
